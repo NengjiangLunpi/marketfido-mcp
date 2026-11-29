@@ -8,12 +8,12 @@ name = "astockevent"
 #    已经不存在了 —— 照着装的人会连到一个不存在的东西。
 #    服务已改为 **remote MCP**（指向 URL，不安装代码），所以这个包不再有实现，
 #    只负责把装到它的人**明确地**引导到新入口，而不是静默地坏掉。
-version = "0.3.0"
-description = "AStockEvent is now a remote MCP server — point your client at https://astockevent.com/mcp/ (this package is a pointer, not an implementation)"
+version = "0.3.1"
+description = "Retired package. Connect directly to MarketFido using a remote MCP client."
 readme = "README.md"
 license = "MIT"
 authors = [
-    {name = "AStockEvent", email = "contact@astockevent.com"},
+    {name = "MarketFido", email = "contact@marketfido.com"},
 ]
 keywords = ["mcp", "a-share", "financial-data", "announcement", "ai-agent"]
 classifiers = [
@@ -28,9 +28,9 @@ requires-python = ">=3.9"
 dependencies = []
 
 [project.urls]
-Homepage = "https://astockevent.com"
-Documentation = "https://astockevent.com/docs"
-Repository = "https://github.com/NengjiangLunpi/astockevent-mcp"
+Homepage = "https://marketfido.com"
+Documentation = "https://marketfido.com/api-explorer"
+Repository = "https://github.com/NengjiangLunpi/marketfido-mcp"
 
 [project.scripts]
 # 🔴 保留和 0.2.x 同名的入口点 —— 装过旧版的人敲同一条命令时，

@@ -1,18 +1,18 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.astockevent/astockevent",
-  "title": "AStockEvent",
-  "description": "A-share filings: reductions, penalties, regulatory letters and stock halts. Source-linked facts.",
+  "name": "com.marketfido/marketfido",
+  "title": "MarketFido",
+  "description": "Search SEC disclosures on acquisitions, earnings, leadership and equity financing, with sources.",
   "version": "0.1.0",
-  "websiteUrl": "https://astockevent.com",
+  "websiteUrl": "https://marketfido.com",
   "repository": {
-    "url": "https://github.com/NengjiangLunpi/astockevent-mcp",
+    "url": "https://github.com/NengjiangLunpi/marketfido-mcp",
     "source": "github"
   },
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://astockevent.com/mcp/"
+      "url": "https://marketfido.com/mcp/"
     }
   ]
 }
